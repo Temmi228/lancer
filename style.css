@@ -1,0 +1,41 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.h {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+
+h1 {
+    text-align: center;
+    padding: 70px ;
+}
+
+
+.n {
+display: flex;
+justify-content: space-around;
+
+padding: 50px;
+}
+.k {
+background-color: rgb(255, 47, 47);
+color: white;
+width: 300px;
+height: 300px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+
+.g {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 100px;
+}
